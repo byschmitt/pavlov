@@ -1,0 +1,19 @@
+{
+  "name": "pavlov",
+  "version": "0.9.0",
+  "description": "One next prompt for Codex, shaped by your project phase and pace.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Pavlov",
+    "shortDescription": "Um próximo prompt que leva o trabalho adiante.",
+    "longDescription": "O Pavlov sugere uma ação no fim das respostas de trabalho. O Momentum adapta o próximo passo à fase do projeto e ao teu ritmo. A memória local guarda objetivos por pasta, sinaliza conflitos e recupera ideias desbloqueadas. A polinização compartilha apenas técnicas de um catálogo fixo.",
+    "category": "Productivity",
+    "brandColor": "#D45024",
+    "defaultPrompt": [
+      "Pavlov, qual decisão destrava essa entrega?",
+      "Pavlov, me dá outra direção.",
+      "Pavlov, ritmo"
+    ]
+  }
+}

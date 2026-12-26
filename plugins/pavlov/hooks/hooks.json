@@ -1,0 +1,29 @@
+{
+  "description": "Pavlov · Momentum, avisos de conflito, memória por pasta e sugestões em cada entrega.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/submit.cjs\"",
+            "commandWindows": "node -e \"require(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','submit.cjs')).main()\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/submit.cjs\"",
+            "commandWindows": "node -e \"require(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','submit.cjs')).main()\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

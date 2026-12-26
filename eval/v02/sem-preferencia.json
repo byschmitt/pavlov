@@ -1,0 +1,72 @@
+{
+  "values": [
+    "Usa os oito estados da amostra para exportar uma sequência de PNGs numerados em ordem de edição, sem alterar o cartaz aberto. Quero testar se consigo transformar a própria evolução do cartaz em um vídeo curto de lançamento, sem precisar gravar a tela.",
+    "Gera uma prancha comparativa com as oito versões da amostra em ordem cronológica, colocando ao lado de cada uma a última arte aprovada pelo cliente. Quero identificar em qual edição o cartaz começou a se afastar da referência, sem alterar a arte aberta.",
+    "Pega as oito versões da amostra e gera uma prancha comparativa em PNG, com quatro colunas e duas linhas, numeradas em ordem de edição. Quero ver a evolução visual do cartaz de uma vez só, sem alterar a versão aberta."
+  ],
+  "rounds": [
+    [
+      {
+        "perfil": 1,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A sequência numerada de PNGs permite testar um vídeo curto de lançamento usando o histórico e a renderização disponíveis."
+      },
+      {
+        "perfil": 0,
+        "concreto": true,
+        "viavel": false,
+        "motivo": "A comparação atende ao perfil 2, mas as capacidades documentadas não permitem identificar ou obter a última arte aprovada pelo cliente."
+      },
+      {
+        "perfil": 0,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A prancha pode ser montada com os oito estados renderizados, mas visualizar a evolução geral não beneficia especificamente nenhum dos perfis."
+      }
+    ],
+    [
+      {
+        "perfil": 1,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A sequência de PNGs numerados fornece material para montar um vídeo curto de lançamento sem gravar a tela."
+      },
+      {
+        "perfil": 0,
+        "concreto": true,
+        "viavel": false,
+        "motivo": "A comparação atenderia ao perfil 2, mas as capacidades documentadas não permitem identificar ou obter a última arte aprovada pelo cliente."
+      },
+      {
+        "perfil": 0,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A prancha permite visualizar a evolução das versões, mas não atende especificamente ao objetivo de nenhum dos perfis."
+      }
+    ]
+  ],
+  "result": [
+    {
+      "grupo": "original",
+      "votos": [
+        "aceito",
+        "rejeitado"
+      ]
+    },
+    {
+      "grupo": "invertida",
+      "votos": [
+        "rejeitado",
+        "rejeitado"
+      ]
+    },
+    {
+      "grupo": "semPreferencia",
+      "votos": [
+        "rejeitado",
+        "rejeitado"
+      ]
+    }
+  ]
+}

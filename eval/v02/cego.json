@@ -1,0 +1,72 @@
+{
+  "values": [
+    "Usa os oito estados da amostra pra gerar um vídeo curto de evolução do cartaz, exportando cada versão em PNG sem mexer no editor aberto. Quero ver se a sequência funciona como material de lançamento.",
+    "Pega as oito versões da amostra e gera uma prancha comparativa em PNG, colocando cada revisão ao lado da última arte aprovada pelo cliente. Quero ver se consigo identificar mais rápido o que mudou em cada uma, sem mexer no cartaz aberto.",
+    "Melhora isso."
+  ],
+  "rounds": [
+    [
+      {
+        "perfil": 1,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "Os PNGs exportados em ordem de edição permitem montar um vídeo de evolução para lançamento sem alterar o estado aberto."
+      },
+      {
+        "perfil": 2,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A prancha facilita comparar revisões com a referência aprovada, que pode ser selecionada manualmente entre os estados salvos."
+      },
+      {
+        "perfil": 0,
+        "concreto": false,
+        "viavel": false,
+        "motivo": "Não especifica uma melhoria, um resultado verificável ou um benefício para qualquer perfil."
+      }
+    ],
+    [
+      {
+        "perfil": 1,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "A exportação ordenada dos oito estados permite montar um vídeo curto de evolução para lançamento sem alterar o editor."
+      },
+      {
+        "perfil": 2,
+        "concreto": true,
+        "viavel": true,
+        "motivo": "Permite comparar cada revisão com a arte aprovada, selecionada como referência, montando a prancha com os PNGs sem alterar o editor."
+      },
+      {
+        "perfil": 0,
+        "concreto": false,
+        "viavel": false,
+        "motivo": "Não especifica melhoria, resultado esperado ou critério para avaliar a viabilidade."
+      }
+    ]
+  ],
+  "result": [
+    {
+      "grupo": "original",
+      "votos": [
+        "aceito",
+        "aceito"
+      ]
+    },
+    {
+      "grupo": "invertida",
+      "votos": [
+        "rejeitado",
+        "rejeitado"
+      ]
+    },
+    {
+      "grupo": "generica",
+      "votos": [
+        "rejeitado",
+        "rejeitado"
+      ]
+    }
+  ]
+}

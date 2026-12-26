@@ -1,0 +1,17 @@
+.local-lab/
+node_modules/
+*.log
+.DS_Store
+dist/
+.pavlov/
+.codex/
+.env
+.env.*
+memory-v1.json
+memory.lock/
+memory-*.tmp
+*.pem
+*.key
+*.local
+*.zip
+Thumbs.db

@@ -1,0 +1,25 @@
+{
+  "name": "pavlov-codex",
+  "version": "0.9.0",
+  "private": true,
+  "description": "A Codex plugin that suggests the next useful prompt at the pace of your project.",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "setup": "node install.cjs",
+    "test": "node --test",
+    "memory": "node scripts/memory.cjs",
+    "test:live": "node eval/live.cjs",
+    "evaluate": "node eval/replay.cjs",
+    "test:self": "node eval/self.cjs",
+    "test:profiles": "node eval/profiles.cjs",
+    "test:quality": "node eval/quality.cjs",
+    "doctor": "node scripts/doctor.cjs",
+    "test:install": "node scripts/check-install.cjs",
+    "demo": "node eval/momentum.cjs",
+    "release:check": "node scripts/check-release.cjs",
+    "bundle": "node scripts/check-release.cjs --bundle"
+  },
+  "license": "Apache-2.0"
+}
