@@ -2,11 +2,16 @@
 
 **One next prompt for Codex, shaped by the work you just finished.**
 
+<a id="two-chats-one-unfinished-idea"></a>
+
+![Two Codex chats. A poster timelapse is blocked on Monday. On Thursday, a request for thumbnails unlocks the idea and Pavlov suggests it again.](docs/media/pavlov-en.gif)
+
+*20-second simulation · Two chats in the same project with local memory on. The right panel illustrates the poster editor.*
+
 [Português do Brasil](README.pt-BR.md) · [What's new in 0.9](CHANGELOG.md) · [Privacy](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-## Two chats, one unfinished idea
-
-*Illustrative excerpts from the same project folder, with local memory enabled.*
+<details>
+<summary>Read the two conversations</summary>
 
 ### Monday · The idea has to wait
 
@@ -27,7 +32,9 @@ For a poster timelapse, we still need to render each version without changing th
 
 You only asked for thumbnails. Pavlov remembered what was missing on Monday and brought the idea back in the same reply that made it possible.
 
-You can send it, adjust it or move on. **Pavlov never submits or executes its suggestion.** The current Codex model writes it in your language. There is no separate AI request, subscription or API key. The extra context and output do use tokens.
+</details>
+
+You can send the suggestion, adjust it or move on. **Pavlov never submits or executes its suggestion.** The current Codex model writes it in your language. There is no separate AI request, subscription or API key. The extra context and output do use tokens.
 
 ## Install
 

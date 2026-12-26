@@ -2,11 +2,14 @@
 
 **Um próximo prompt no fim da resposta do Codex, baseado no que tu acabou de construir.**
 
+![Dois chats no Codex. Na segunda, o timelapse do cartaz é inviável. Na quinta, um pedido de miniaturas desbloqueia a ideia e o Pavlov volta a sugerir o vídeo.](docs/media/pavlov-pt.gif)
+
+*Simulação de 20 segundos · Dois chats no mesmo projeto com memória local ativa. O painel à direita ilustra o editor de cartazes.*
+
 [English](README.md) · [Novidades da v0.9](CHANGELOG.md) · [Guia completo](docs/guia.md) · [Privacidade](SECURITY.md)
 
-## Duas conversas e uma ideia que ficou pra depois
-
-*Exemplo ilustrativo de dois chats na mesma pasta de projeto, com a memória local ativa.*
+<details>
+<summary>Ler as duas conversas</summary>
 
 ### Segunda · A ideia precisa esperar
 
@@ -26,6 +29,8 @@ Para criar um timelapse do cartaz, ainda falta renderizar cada versão sem alter
 > Agora que cada versão renderiza sem mexer na tela, usa as oito versões pra criar um timelapse do cartaz. Coloca “Exportar vídeo do processo” ao lado do botão de PNG.
 
 Tu só pediu miniaturas. O Pavlov lembrou do que faltava na segunda e trouxe a ideia de volta na mesma resposta em que ela se tornou possível.
+
+</details>
 
 Tu pode aproveitar, adaptar ou ignorar. **O Pavlov nunca envia nem executa a sugestão.** O próprio modelo do turno escreve o prompt. O texto usa tokens da conversa, sem chamada extra à IA, serviço em segundo plano ou chave de API própria.
 
